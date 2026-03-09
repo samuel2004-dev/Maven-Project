@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brand Strategy Vision Board | Premium Coffee Steep</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        coffee: {
+                            50: '#fdf8f6',
+                            100: '#f2e8e5',
+                            200: '#eaddd7',
+                            300: '#e0c1b3',
+                            400: '#d3a28e',
+                            500: '#bf765f',
+                            600: '#a65d4a',
+                            700: '#8b4a3b',
+                            800: '#723d33',
+                            900: '#5e352e',
+                            950: '#331b18',
+                        },
+                        gold: {
+                            400: '#d4af37',
+                            500: '#c5a028',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #331b18;
+            color: #f2e8e5;
+            overflow-x: hidden;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.06);
+            border-color: rgba(212, 175, 55, 0.3);
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #f2e8e5, #d3a28e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #331b18;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #8b4a3b;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-coffee-400 selection:text-coffee-950">
+
+    <!-- Hero Section -->
+    <header class="relative min-h-[60vh] flex items-center justify-center overflow-hidden px-6 pt-20 pb-12">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute top-0 left-1/4 w-96 h-96 bg-coffee-800/30 rounded-full blur-[100px] animate-float"></div>
+            <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-gold-500/10 rounded-full blur-[100px] animate-float" style="animation-delay: -3s;"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-5xl text-center space-y-6 animate-fade-in">
+            <span class="inline-block px-4 py-1.5 rounded-full border border-gold-400/30 bg-gold-400/5 text-gold-400 text-sm font-semibold tracking-widest uppercase">
+                Product Vision Board 2026
+            </span>
+            <h1 class="text-6xl md:text-8xl font-serif font-bold text-gradient leading-tight">
+                The Art of <br><span class="italic text-white">The Steep</span>
+            </h1>
+            <p class="text-coffee-300 text-lg md:text-xl max-w-2xl mx-auto font-light leading-relaxed">
+                Elevating the mobile coffee experience through scientific precision, adventurous community, and premium lifestyle partnerships.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 pb-24 space-y-32">
+
+        <!-- Section 1: Content Marketing -->
+        <section class="space-y-12">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-coffee-800 pb-8">
+                <div class="space-y-2">
+                    <h2 class="text-4xl font-serif font-bold text-white italic">01. Content Marketing</h2>
+                    <p class="text-coffee-400 uppercase tracking-widest text-sm font-semibold">The Science of the Steep</p>
+                </div>
+                <div class="max-w-md text-coffee-300 text-sm italic">
+                    "Directly addresses consumer skepticism regarding the quality of 'bagged' coffee; differentiates from low-quality instant alternatives."
+                </div>
+            </div>
+
+            <div class="bento-grid">
+                <!-- Visual Board -->
+                <div class="col-span-12 lg:col-span-7 rounded-3xl overflow-hidden shadow-2xl group relative">
+                    <div class="absolute inset-0 bg-coffee-950/20 group-hover:bg-transparent transition-colors duration-500"></div>
+                    <img src='https://opal.google/board/blobs/3905e3d6-dc49-4c26-adb1-ff89cad94cc9' alt='Science of the Steep Vision Board' class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" />
+                </div>
+
+                <!-- Strategic Content -->
+                <div class="col-span-12 lg:col-span-5 space-y-6">
+                    <div class="glass-card p-8 rounded-3xl h-full flex flex-col justify-center">
+                        <h3 class="text-2xl font-semibold mb-6 text-gold-400">Campaign Pillars</h3>
+                        <ul class="space-y-6">
+                            <li class="flex gap-4">
+                                <span class="text-coffee-500 font-bold font-serif text-xl italic">01</span>
+                                <div>
+                                    <h4 class="font-bold text-white">The Science of the Steep</h4>
+                                    <p class="text-coffee-300 text-sm">Explaining coffee bag technology and aroma preservation.</p>
+                                </div>
+                            </li>
+                            <li class="flex gap-4">
+                                <span class="text-coffee-500 font-bold font-serif text-xl italic">02</span>
+                                <div>
+                                    <h4 class="font-bold text-white">Sustainability Roadmap</h4>
+                                    <p class="text-coffee-300 text-sm">Compostable bags and ethical bean sourcing transparency.</p>
+                                </div>
+                            </li>
+                            <li class="flex gap-4">
+                                <span class="text-coffee-500 font-bold font-serif text-xl italic">03</span>
+                                <div>
+                                    <h4 class="font-bold text-white">Morning Rituals</h4>
+                                    <p class="text-coffee-300 text-sm">Interviewing high achievers on their brewing routines.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Social Media -->
+        <section class="space-y-12">
+            <div class="flex flex-col md:flex-row-reverse md:items-end justify-between gap-6 border-b border-coffee-800 pb-8">
+                <div class="space-y-2 text-right">
+                    <h2 class="text-4xl font-serif font-bold text-white italic">02. Social Media</h2>
+                    <p class="text-coffee-400 uppercase tracking-widest text-sm font-semibold">#SteepEverywhere Challenge</p>
+                </div>
+                <div class="max-w-md text-coffee-300 text-sm italic text-left">
+                    "Generates social proof and emphasizes portability. Creates a community of coffee lovers who don't compromise on quality."
+                </div>
+            </div>
+
+            <div class="bento-grid">
+                <!-- Strategic Content -->
+                <div class="col-span-12 lg:col-span-4 space-y-4">
+                    <div class="bg-coffee-900/40 p-8 rounded-3xl border border-coffee-800">
+                        <h3 class="text-xl font-bold text-white mb-4">UGC Strategy</h3>
+                        <p class="text-coffee-400 text-sm leading-relaxed mb-6">Encouraging users to capture their brewing moments in unconventional locations—mountaintops, planes, or deep in the city.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-coffee-800 text-coffee-200 text-xs rounded-full">#SteepEverywhere</span>
+                            <span class="px-3 py-1 bg-coffee-800 text-coffee-200 text-xs rounded-full">#AdventureBrew</span>
+                            <span class="px-3 py-1 bg-coffee-800 text-coffee-200 text-xs rounded-full">#NoEquipmentNeeded</span>
+                        </div>
+                    </div>
+                    <div class="glass-card p-8 rounded-3xl">
+                        <h3 class="text-xl font-bold text-white mb-2 italic font-serif">The "Slump" Series</h3>
+                        <p class="text-coffee-400 text-sm italic">TikTok-first content targeting the 3:00 PM energy drop with a mess-free fix.</p>
+                    </div>
+                </div>
+
+                <!-- Visual Board -->
+                <div class="col-span-12 lg:col-span-8 rounded-3xl overflow-hidden shadow-2xl group relative h-[500px]">
+                    <img src='https://opal.google/board/blobs/2fd1b7d9-25a4-45e7-a823-c068c939da11' alt='Steep Everywhere Vision Board' class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" />
+                    <div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-coffee-950/80 to-transparent">
+                        <p class="text-white font-serif text-2xl italic">"Adventure in every cup."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Partnerships -->
+        <section class="space-y-12">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-coffee-800 pb-8">
+                <div class="space-y-2">
+                    <h2 class="text-4xl font-serif font-bold text-white italic">03. Partnerships</h2>
+                    <p class="text-coffee-400 uppercase tracking-widest text-sm font-semibold">Outdoor & Lifestyle Retailers</p>
+                </div>
+                <div class="max-w-md text-coffee-300 text-sm italic">
+                    "Positions the product as a 'premium necessity' rather than a grocery commodity. High-end, rugged, and indispensable."
+                </div>
+            </div>
+
+            <div class="bento-grid">
+                <!-- Visual Board -->
+                <div class="col-span-12 lg:col-span-6 rounded-3xl overflow-hidden shadow-2xl group">
+                    <img src='https://opal.google/board/blobs/4ccca74b-3928-4575-868a-52d80a623236' alt='Partnership Vision Board' class="w-full h-full object-cover transform group-hover:rotate-1 transition-transform duration-700" />
+                </div>
+
+                <!-- Partners Column -->
+                <div class="col-span-12 lg:col-span-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+                        <div>
+                            <div class="w-10 h-10 bg-coffee-800 rounded-lg flex items-center justify-center mb-4 text-gold-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
+                            </div>
+                            <h4 class="font-bold text-white mb-2">Outdoor Retailers</h4>
+                            <p class="text-coffee-400 text-xs">REI, Patagonia, and specialized camping boutiques.</p>
+                        </div>
+                    </div>
+                    <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+                        <div>
+                            <div class="w-10 h-10 bg-coffee-800 rounded-lg flex items-center justify-center mb-4 text-gold-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-10V4m-5 10h.01" />
+                                </svg>
+                            </div>
+                            <h4 class="font-bold text-white mb-2">Boutique Hotels</h4>
+                            <p class="text-coffee-400 text-xs">Replacing sachets with premium steep bags in guest rooms.</p>
+                        </div>
+                    </div>
+                    <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+                        <div>
+                            <div class="w-10 h-10 bg-coffee-800 rounded-lg flex items-center justify-center mb-4 text-gold-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7" />
+                                </svg>
+                            </div>
+                            <h4 class="font-bold text-white mb-2">Adventure Kits</h4>
+                            <p class="text-coffee-400 text-xs">Co-branded YETI/Stanley limited edition releases.</p>
+                        </div>
+                    </div>
+                    <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+                        <div>
+                            <div class="w-10 h-10 bg-coffee-800 rounded-lg flex items-center justify-center mb-4 text-gold-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                            </div>
+                            <h4 class="font-bold text-white mb-2">Corp Wellness</h4>
+                            <p class="text-coffee-400 text-xs">HR tech partnership for employee WFH appreciation kits.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Road Map -->
+        <section class="relative rounded-3xl overflow-hidden bg-coffee-900 border border-coffee-700/50 p-12 md:p-20 text-center space-y-8">
+            <div class="absolute inset-0 opacity-10 pointer-events-none">
+                <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#d4af37" stroke-width="0.5"/>
+                        </pattern>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#grid)" />
+                </svg>
+            </div>
+
+            <div class="relative z-10 space-y-4">
+                <h2 class="text-4xl font-serif font-bold text-white italic">Execution Roadmap</h2>
+                <p class="text-coffee-300 max-w-xl mx-auto">Turning the vision into market dominance. Immediate strategic steps.</p>
+            </div>
+
+            <div class="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-coffee-950/50 p-6 rounded-2xl border border-coffee-800">
+                    <div class="text-gold-400 font-serif text-3xl mb-2">01</div>
+                    <h5 class="text-white font-bold mb-2">Launch UGC</h5>
+                    <p class="text-coffee-400 text-sm">Identify 20 key influencers to seed #SteepEverywhere.</p>
+                </div>
+                <div class="bg-coffee-950/50 p-6 rounded-2xl border border-coffee-800">
+                    <div class="text-gold-400 font-serif text-3xl mb-2">02</div>
+                    <h5 class="text-white font-bold mb-2">Visual Assets</h5>
+                    <p class="text-coffee-400 text-sm">Produce R&D-backed infographics for "Science of the Steep".</p>
+                </div>
+                <div class="bg-coffee-950/50 p-6 rounded-2xl border border-coffee-800">
+                    <div class="text-gold-400 font-serif text-3xl mb-2">03</div>
+                    <h5 class="text-white font-bold mb-2">Pilot Program</h5>
+                    <p class="text-coffee-400 text-sm">Initiate outreach for "on-the-go" luxury positioning trials.</p>
+                </div>
+            </div>
+            
+            <button class="relative z-10 mt-10 px-8 py-4 bg-gold-400 text-coffee-950 font-bold rounded-full hover:bg-gold-500 transition-colors shadow-lg shadow-gold-500/20">
+                Download Comprehensive Strategy
+            </button>
+        </section>
+
+    </main>
+
+    <script>
+        // Simple scroll reveal observer
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
+
